@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dolphin CRM contact management">
+  <title>Dolphin CRM</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/api.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/dashboard" aria-label="Dolphin CRM home">
+      <span class="brand-mark" aria-hidden="true">D</span>
+      <span>Dolphin CRM</span>
+    </a>
+    <span id="topbar-user" class="topbar-user"></span>
+  </header>
+  <div class="app-layout">
+    <aside id="sidebar" class="sidebar" aria-label="Main navigation" hidden>
+      <nav>
+        <a href="#/dashboard" data-nav="dashboard"><span aria-hidden="true">⌂</span> Home</a>
+        <a href="#/contacts/new" data-nav="new-contact"><span aria-hidden="true">＋</span> New Contact</a>
+        <a href="#/users" data-nav="users" id="users-nav" hidden><span aria-hidden="true">♙</span> Users</a>
+        <button id="logout-button" class="nav-button" type="button"><span aria-hidden="true">↪</span> Logout</button>
+      </nav>
+      <div class="sidebar-note">Relationships, thoughtfully managed.</div>
+    </aside>
+    <main id="main-content" class="main-content" tabindex="-1">
+      <div class="loading-state">Loading Dolphin CRM…</div>
+    </main>
+  </div>
+  <footer id="site-footer" class="site-footer" hidden>Copyright © 2026 Dolphin CRM</footer>
+</body>
+</html>
